@@ -1,0 +1,9 @@
+metric,value
+total_customers,61503.0
+avg_pd_percent,39.78902747924329
+median_pd_percent,36.868826
+high_risk_customers_d_e,9226.0
+high_risk_pct,15.000894265320392
+total_exposure,36765080145.0
+total_expected_loss,6347772760.245447
+portfolio_el_rate_pct,17.26576614333516
